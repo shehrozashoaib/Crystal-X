@@ -32,7 +32,7 @@ class AtomCustomJSONInitializer(object):
         self._embedding = {int(k): np.array(v, dtype=float) for k, v in elem_embedding.items()}
 
     def get_atom_fea(self, atom_type):
-        assert atom_type in self._embedding, f"element Z={atom_type} not in atom_init.json"
+        assert atom_type in self._embedding, f"element Z={atom_type} not in the atom feature file"
         return self._embedding[atom_type]
 
 
