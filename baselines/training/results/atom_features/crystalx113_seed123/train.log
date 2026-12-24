@@ -1,0 +1,203 @@
+[data] train=61640 val=6848 test=6848
+[model] orig_atom_fea_len=113 nbr_fea_len=101 n_conv=6 loss=l1 lr=0.0001 params=767873
+epoch   0  train_MAE=0.7255  val_MAE=0.5667  *best
+epoch   1  train_MAE=0.5547  val_MAE=0.5141  *best
+epoch   2  train_MAE=0.5073  val_MAE=0.4856  *best
+epoch   3  train_MAE=0.4778  val_MAE=0.4660  *best
+epoch   4  train_MAE=0.4515  val_MAE=0.4397  *best
+epoch   5  train_MAE=0.4368  val_MAE=0.4326  *best
+epoch   6  train_MAE=0.4174  val_MAE=0.4185  *best
+epoch   7  train_MAE=0.4014  val_MAE=0.4120  *best
+epoch   8  train_MAE=0.3951  val_MAE=0.4053  *best
+epoch   9  train_MAE=0.3784  val_MAE=0.3986  *best
+epoch  10  train_MAE=0.3675  val_MAE=0.3880  *best
+epoch  11  train_MAE=0.3610  val_MAE=0.3822  *best
+epoch  12  train_MAE=0.3534  val_MAE=0.3804  *best
+epoch  13  train_MAE=0.3444  val_MAE=0.3657  *best
+epoch  14  train_MAE=0.3367  val_MAE=0.3704
+epoch  15  train_MAE=0.3281  val_MAE=0.3643  *best
+epoch  16  train_MAE=0.3273  val_MAE=0.3779
+epoch  17  train_MAE=0.3186  val_MAE=0.3529  *best
+epoch  18  train_MAE=0.3135  val_MAE=0.3502  *best
+epoch  19  train_MAE=0.3077  val_MAE=0.3464  *best
+epoch  20  train_MAE=0.3047  val_MAE=0.3456  *best
+epoch  21  train_MAE=0.2970  val_MAE=0.3519
+epoch  22  train_MAE=0.2956  val_MAE=0.3391  *best
+epoch  23  train_MAE=0.2898  val_MAE=0.3336  *best
+epoch  24  train_MAE=0.2876  val_MAE=0.3342
+epoch  25  train_MAE=0.2858  val_MAE=0.3309  *best
+epoch  26  train_MAE=0.2784  val_MAE=0.3456
+epoch  27  train_MAE=0.2773  val_MAE=0.3326
+epoch  28  train_MAE=0.2724  val_MAE=0.3234  *best
+epoch  29  train_MAE=0.2683  val_MAE=0.3243
+epoch  30  train_MAE=0.2667  val_MAE=0.3413
+epoch  31  train_MAE=0.2652  val_MAE=0.3151  *best
+epoch  32  train_MAE=0.2618  val_MAE=0.3177
+epoch  33  train_MAE=0.2580  val_MAE=0.3168
+epoch  34  train_MAE=0.2571  val_MAE=0.3061  *best
+epoch  35  train_MAE=0.2543  val_MAE=0.3209
+epoch  36  train_MAE=0.2538  val_MAE=0.3221
+epoch  37  train_MAE=0.2487  val_MAE=0.3068
+epoch  38  train_MAE=0.2456  val_MAE=0.3106
+epoch  39  train_MAE=0.2433  val_MAE=0.3072
+epoch  40  train_MAE=0.2414  val_MAE=0.3049  *best
+epoch  41  train_MAE=0.2404  val_MAE=0.3032  *best
+epoch  42  train_MAE=0.2371  val_MAE=0.3020  *best
+epoch  43  train_MAE=0.2351  val_MAE=0.3218
+epoch  44  train_MAE=0.2339  val_MAE=0.3219
+epoch  45  train_MAE=0.2311  val_MAE=0.3021
+epoch  46  train_MAE=0.2284  val_MAE=0.3081
+epoch  47  train_MAE=0.2311  val_MAE=0.3049
+epoch  48  train_MAE=0.2263  val_MAE=0.3115
+epoch  49  train_MAE=0.2250  val_MAE=0.3094
+epoch  50  train_MAE=0.2217  val_MAE=0.2963  *best
+epoch  51  train_MAE=0.2223  val_MAE=0.2972
+epoch  52  train_MAE=0.2190  val_MAE=0.3024
+epoch  53  train_MAE=0.2183  val_MAE=0.2901  *best
+epoch  54  train_MAE=0.2155  val_MAE=0.2983
+epoch  55  train_MAE=0.2151  val_MAE=0.2974
+epoch  56  train_MAE=0.2106  val_MAE=0.2908
+epoch  57  train_MAE=0.2115  val_MAE=0.2920
+epoch  58  train_MAE=0.2095  val_MAE=0.2888  *best
+epoch  59  train_MAE=0.2066  val_MAE=0.2953
+epoch  60  train_MAE=0.2091  val_MAE=0.2910
+epoch  61  train_MAE=0.2062  val_MAE=0.2912
+epoch  62  train_MAE=0.2051  val_MAE=0.2870  *best
+epoch  63  train_MAE=0.2024  val_MAE=0.2901
+epoch  64  train_MAE=0.2003  val_MAE=0.2882
+epoch  65  train_MAE=0.2013  val_MAE=0.2966
+epoch  66  train_MAE=0.2011  val_MAE=0.2842  *best
+epoch  67  train_MAE=0.1975  val_MAE=0.2994
+epoch  68  train_MAE=0.1977  val_MAE=0.2853
+epoch  69  train_MAE=0.1952  val_MAE=0.2916
+epoch  70  train_MAE=0.1933  val_MAE=0.2841  *best
+epoch  71  train_MAE=0.1922  val_MAE=0.2904
+epoch  72  train_MAE=0.1955  val_MAE=0.2847
+epoch  73  train_MAE=0.1919  val_MAE=0.2911
+epoch  74  train_MAE=0.1891  val_MAE=0.2767  *best
+epoch  75  train_MAE=0.1876  val_MAE=0.2798
+epoch  76  train_MAE=0.1882  val_MAE=0.2846
+epoch  77  train_MAE=0.1883  val_MAE=0.2825
+epoch  78  train_MAE=0.1864  val_MAE=0.2841
+epoch  79  train_MAE=0.1829  val_MAE=0.2818
+epoch  80  train_MAE=0.1824  val_MAE=0.2768
+epoch  81  train_MAE=0.1810  val_MAE=0.2787
+epoch  82  train_MAE=0.1829  val_MAE=0.2802
+epoch  83  train_MAE=0.1806  val_MAE=0.2905
+epoch  84  train_MAE=0.1808  val_MAE=0.2844
+epoch  85  train_MAE=0.1789  val_MAE=0.2759  *best
+epoch  86  train_MAE=0.1785  val_MAE=0.2809
+epoch  87  train_MAE=0.1783  val_MAE=0.2858
+epoch  88  train_MAE=0.1762  val_MAE=0.2806
+epoch  89  train_MAE=0.1737  val_MAE=0.2820
+epoch  90  train_MAE=0.1742  val_MAE=0.2821
+epoch  91  train_MAE=0.1752  val_MAE=0.2758  *best
+epoch  92  train_MAE=0.1724  val_MAE=0.2768
+epoch  93  train_MAE=0.1733  val_MAE=0.2749  *best
+epoch  94  train_MAE=0.1712  val_MAE=0.2847
+epoch  95  train_MAE=0.1713  val_MAE=0.2765
+epoch  96  train_MAE=0.1714  val_MAE=0.2711  *best
+epoch  97  train_MAE=0.1726  val_MAE=0.2805
+epoch  98  train_MAE=0.1676  val_MAE=0.2769
+epoch  99  train_MAE=0.1685  val_MAE=0.2757
+epoch 100  train_MAE=0.1478  val_MAE=0.2579  *best
+epoch 101  train_MAE=0.1382  val_MAE=0.2585
+epoch 102  train_MAE=0.1353  val_MAE=0.2574  *best
+epoch 103  train_MAE=0.1339  val_MAE=0.2577
+epoch 104  train_MAE=0.1325  val_MAE=0.2565  *best
+epoch 105  train_MAE=0.1320  val_MAE=0.2568
+epoch 106  train_MAE=0.1302  val_MAE=0.2565
+epoch 107  train_MAE=0.1287  val_MAE=0.2562  *best
+epoch 108  train_MAE=0.1286  val_MAE=0.2576
+epoch 109  train_MAE=0.1285  val_MAE=0.2577
+epoch 110  train_MAE=0.1274  val_MAE=0.2579
+epoch 111  train_MAE=0.1279  val_MAE=0.2583
+epoch 112  train_MAE=0.1266  val_MAE=0.2566
+epoch 113  train_MAE=0.1270  val_MAE=0.2575
+epoch 114  train_MAE=0.1266  val_MAE=0.2580
+epoch 115  train_MAE=0.1257  val_MAE=0.2571
+epoch 116  train_MAE=0.1257  val_MAE=0.2574
+epoch 117  train_MAE=0.1257  val_MAE=0.2579
+epoch 118  train_MAE=0.1247  val_MAE=0.2581
+epoch 119  train_MAE=0.1252  val_MAE=0.2585
+epoch 120  train_MAE=0.1250  val_MAE=0.2577
+epoch 121  train_MAE=0.1244  val_MAE=0.2581
+epoch 122  train_MAE=0.1237  val_MAE=0.2573
+epoch 123  train_MAE=0.1228  val_MAE=0.2565
+epoch 124  train_MAE=0.1231  val_MAE=0.2575
+epoch 125  train_MAE=0.1231  val_MAE=0.2585
+epoch 126  train_MAE=0.1229  val_MAE=0.2574
+epoch 127  train_MAE=0.1224  val_MAE=0.2570
+epoch 128  train_MAE=0.1227  val_MAE=0.2569
+epoch 129  train_MAE=0.1221  val_MAE=0.2566
+epoch 130  train_MAE=0.1219  val_MAE=0.2556  *best
+epoch 131  train_MAE=0.1203  val_MAE=0.2580
+epoch 132  train_MAE=0.1216  val_MAE=0.2563
+epoch 133  train_MAE=0.1207  val_MAE=0.2561
+epoch 134  train_MAE=0.1218  val_MAE=0.2567
+epoch 135  train_MAE=0.1213  val_MAE=0.2561
+epoch 136  train_MAE=0.1207  val_MAE=0.2559
+epoch 137  train_MAE=0.1208  val_MAE=0.2576
+epoch 138  train_MAE=0.1200  val_MAE=0.2566
+epoch 139  train_MAE=0.1203  val_MAE=0.2576
+epoch 140  train_MAE=0.1196  val_MAE=0.2577
+epoch 141  train_MAE=0.1208  val_MAE=0.2567
+epoch 142  train_MAE=0.1187  val_MAE=0.2563
+epoch 143  train_MAE=0.1192  val_MAE=0.2574
+epoch 144  train_MAE=0.1191  val_MAE=0.2575
+epoch 145  train_MAE=0.1184  val_MAE=0.2573
+epoch 146  train_MAE=0.1183  val_MAE=0.2567
+epoch 147  train_MAE=0.1191  val_MAE=0.2570
+epoch 148  train_MAE=0.1189  val_MAE=0.2569
+epoch 149  train_MAE=0.1178  val_MAE=0.2589
+epoch 150  train_MAE=0.1188  val_MAE=0.2569
+epoch 151  train_MAE=0.1181  val_MAE=0.2569
+epoch 152  train_MAE=0.1170  val_MAE=0.2576
+epoch 153  train_MAE=0.1167  val_MAE=0.2567
+epoch 154  train_MAE=0.1182  val_MAE=0.2566
+epoch 155  train_MAE=0.1162  val_MAE=0.2554  *best
+epoch 156  train_MAE=0.1170  val_MAE=0.2583
+epoch 157  train_MAE=0.1164  val_MAE=0.2565
+epoch 158  train_MAE=0.1163  val_MAE=0.2560
+epoch 159  train_MAE=0.1173  val_MAE=0.2571
+epoch 160  train_MAE=0.1165  val_MAE=0.2569
+epoch 161  train_MAE=0.1168  val_MAE=0.2581
+epoch 162  train_MAE=0.1157  val_MAE=0.2564
+epoch 163  train_MAE=0.1160  val_MAE=0.2562
+epoch 164  train_MAE=0.1156  val_MAE=0.2570
+epoch 165  train_MAE=0.1162  val_MAE=0.2562
+epoch 166  train_MAE=0.1164  val_MAE=0.2563
+epoch 167  train_MAE=0.1158  val_MAE=0.2576
+epoch 168  train_MAE=0.1149  val_MAE=0.2559
+epoch 169  train_MAE=0.1147  val_MAE=0.2569
+epoch 170  train_MAE=0.1146  val_MAE=0.2567
+epoch 171  train_MAE=0.1143  val_MAE=0.2572
+epoch 172  train_MAE=0.1143  val_MAE=0.2583
+epoch 173  train_MAE=0.1147  val_MAE=0.2565
+epoch 174  train_MAE=0.1153  val_MAE=0.2589
+epoch 175  train_MAE=0.1144  val_MAE=0.2557
+epoch 176  train_MAE=0.1147  val_MAE=0.2576
+epoch 177  train_MAE=0.1139  val_MAE=0.2555
+epoch 178  train_MAE=0.1139  val_MAE=0.2564
+epoch 179  train_MAE=0.1132  val_MAE=0.2561
+epoch 180  train_MAE=0.1148  val_MAE=0.2566
+epoch 181  train_MAE=0.1129  val_MAE=0.2573
+epoch 182  train_MAE=0.1137  val_MAE=0.2576
+epoch 183  train_MAE=0.1125  val_MAE=0.2562
+epoch 184  train_MAE=0.1134  val_MAE=0.2558
+epoch 185  train_MAE=0.1123  val_MAE=0.2562
+epoch 186  train_MAE=0.1128  val_MAE=0.2571
+epoch 187  train_MAE=0.1130  val_MAE=0.2568
+epoch 188  train_MAE=0.1125  val_MAE=0.2564
+epoch 189  train_MAE=0.1127  val_MAE=0.2558
+epoch 190  train_MAE=0.1123  val_MAE=0.2556
+epoch 191  train_MAE=0.1122  val_MAE=0.2581
+epoch 192  train_MAE=0.1125  val_MAE=0.2569
+epoch 193  train_MAE=0.1115  val_MAE=0.2571
+epoch 194  train_MAE=0.1113  val_MAE=0.2584
+epoch 195  train_MAE=0.1112  val_MAE=0.2574
+epoch 196  train_MAE=0.1111  val_MAE=0.2564
+epoch 197  train_MAE=0.1123  val_MAE=0.2583
+epoch 198  train_MAE=0.1105  val_MAE=0.2572
+epoch 199  train_MAE=0.1107  val_MAE=0.2579
+[test] MAE = 0.2554 eV (best epoch 155)

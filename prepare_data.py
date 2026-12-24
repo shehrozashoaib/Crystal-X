@@ -1,6 +1,7 @@
 """Featurize MP 2018.6 or MP 2022 into train/val/test tensor files for train.py.
 
     python prepare_data.py mp2018 --moddata MP_2018.6 --out data/mp2018
+    python prepare_data.py mp2018 --moddata MP_2018.6 --out data/mp2018_cgcnn --atom-features cgcnn
     MP_API_KEY=... python prepare_data.py mp2022 --out data/mp2022
 """
 import argparse
@@ -14,6 +15,12 @@ from pathlib import Path
 import torch
 
 from crystalx.data import CrystalFeaturizer, load_mp2018, load_mp2022
+
+# per-element atom feature tables (atomic number -> feature vector)
+ATOM_FEATURES = {
+    "crystalx": "atom_init.json",      # 113: one-hot atomic number + orbital block + valence-electron count
+    "cgcnn": "atom_init_cgcnn.json",   # 92: the original CGCNN table (nine one-hot encoded properties)
+}
 
 _featurizer, _records = None, None
 
@@ -57,7 +64,10 @@ def main():
     ap.add_argument("--val-ratio", type=float, default=0.1,
                     help="fraction of the dataset taken from train for validation; 0 = validate on test")
     ap.add_argument("--test-ratio", type=float, default=0.1, help="test fraction for a random split (mp2022)")
-    ap.add_argument("--atom-init", default=str(Path(__file__).parent / "atom_init.json"))
+    ap.add_argument("--atom-features", choices=sorted(ATOM_FEATURES), default="crystalx",
+                    help="atom feature set: crystalx (113 features, used by the released weights) "
+                         "or cgcnn (the original 92-feature CGCNN table)")
+    ap.add_argument("--atom-init", help="custom atom feature JSON; overrides --atom-features")
     ap.add_argument("--max-num-nbr", type=int, default=15)
     ap.add_argument("--radius", type=float, default=20)
     ap.add_argument("--step", type=float, default=0.2)
@@ -65,7 +75,12 @@ def main():
     ap.add_argument("--workers", type=int, default=os.cpu_count())
     args = ap.parse_args()
 
-    metadata = {"dataset": args.dataset}
+    if args.atom_init:
+        args.atom_features = "custom"
+    else:
+        args.atom_init = str(Path(__file__).parent / ATOM_FEATURES[args.atom_features])
+    metadata = {"dataset": args.dataset, "atom_features": args.atom_features,
+                "atom_init": Path(args.atom_init).name}
     if args.dataset == "mp2018":
         assert args.moddata, "--moddata is required for mp2018"
         args.split = args.split or str(Path(__file__).parent / "splits" / "mp2018_benchmark.json")
@@ -73,7 +88,8 @@ def main():
     else:
         assert args.api_key, "set MP_API_KEY or pass --api-key for mp2022"
         ids, targets, structures, metadata["mp_database_version"] = load_mp2022(args.api_key)
-    print(f"[data] {args.dataset}: {len(ids)} crystals", flush=True)
+    print(f"[data] {args.dataset}: {len(ids)} crystals, atom features: {args.atom_features} "
+          f"({metadata['atom_init']})", flush=True)
 
     split = make_split(ids, args)
     out = Path(args.out)
